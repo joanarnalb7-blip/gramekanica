@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GrameKànica · Taller mecánico multimarca en Santa Coloma de Gramenet</title>
+  <meta name="description" content="Taller mecánico multimarca en Santa Coloma de Gramenet. Mecánica, diagnosis, frenos, neumáticos, pre-ITV y aire acondicionado. Pide cita online. 934 68 25 73." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0C'/%3E%3Ctext x='32' y='46' font-family='Arial' font-style='italic' font-weight='900' font-size='40' text-anchor='middle' fill='%23FF6A1A'%3EK%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="GrameKànica · Tu taller de confianza en Santa Coloma" />
+  <meta property="og:description" content="Taller multimarca. Pide cita online y cuéntanos qué le pasa al coche." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800;1,900&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261214b" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "GrameKànica",
+    "telephone": "+34 934 68 25 73",
+    "address": { "@type": "PostalAddress", "streetAddress": "Carrer del Perú, 23", "postalCode": "08921", "addressLocality": "Santa Coloma de Gramenet", "addressCountry": "ES" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:15", "closes": "13:15" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "15:15", "closes": "19:15" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "52" }
+  }
+  </script>
+
+  <script defer src="lib/manifest.js?v=20261214b"></script>
+  <script defer src="lib/onnex.js?v=20261214b"></script>
+  <script defer src="main.js?v=20261214b"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <canvas class="sparks" aria-hidden="true"></canvas>
+
+  <!-- ══ 1. CABECERA ══ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner wrap">
+      <a class="logo" href="#top" aria-label="GrameKànica, inicio">
+        <span class="logo__word">Grame<span class="logo__k">K</span>ànica</span>
+        <span class="logo__sub">Centre de reparació d'automòbils</span>
+      </a>
+
+      <nav class="nav__menu" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#cita">Cita online</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav__menu-tel" href="tel:+34934682573">Llamar al 934 68 25 73</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="nav__tel" href="tel:+34934682573" aria-label="Llamar al 934 68 25 73">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span>934 68 25 73</span>
+        </a>
+        <a class="btn btn--primary btn--sm nav__cta" href="#cita">Pedir cita</a>
+        <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu" data-burger><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ══ 2. PORTADA ══ -->
+    <section class="hero" id="top">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="status" data-status>
+            <span class="status__dot"></span>
+            <span data-status-text>Lunes a viernes · 9:15–13:15 y 15:15–19:15</span>
+          </p>
+
+          <h1 class="hero__title">
+            Tu taller <span class="hl">de confianza</span><br />en Santa Coloma
+          </h1>
+          <p class="hero__lead">
+            Mecánica multimarca en el Carrer del Perú desde hace más de veinte años.
+            Te decimos qué tiene el coche, cuánto cuesta arreglarlo y no tocamos nada sin tu permiso.
+          </p>
+
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg" href="#cita">
+              Pedir cita online
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="tel:+34934682573">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-fill"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              Llamar
+            </a>
+          </div>
+
+          <a class="rating" href="#opiniones">
+            <span class="rating__stars" aria-hidden="true">★★★★★</span>
+            <span><strong>4,8</strong> en Google · 52 opiniones</span>
+          </a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="false">
+          <svg class="gear gear--big" viewBox="-160 -160 320 320" aria-hidden="true">
+            <circle r="128" class="gear__teeth" />
+            <circle r="112" class="gear__body" />
+            <circle r="78" class="gear__ring" />
+            <g class="gear__spokes">
+              <rect x="-9" y="-108" width="18" height="216" rx="9" />
+              <rect x="-9" y="-108" width="18" height="216" rx="9" transform="rotate(60)" />
+              <rect x="-9" y="-108" width="18" height="216" rx="9" transform="rotate(120)" />
+            </g>
+            <circle r="38" class="gear__hub" />
+            <circle r="16" class="gear__hole" />
+          </svg>
+          <svg class="gear gear--small" viewBox="-90 -90 180 180" aria-hidden="true">
+            <circle r="70" class="gear__teeth gear__teeth--s" />
+            <circle r="58" class="gear__body" />
+            <circle r="22" class="gear__hub" />
+            <circle r="9" class="gear__hole" />
+          </svg>
+
+          <article class="slot-card" data-slot-card>
+            <p class="slot-card__label">Próximo hueco libre</p>
+            <p class="slot-card__when" data-slot-when>Consultando la agenda…</p>
+            <p class="slot-card__note">Reserva en 2 minutos. Te confirmamos por teléfono.</p>
+            <a class="btn btn--primary btn--sm btn--block" href="#cita" data-slot-book>Reservar este hueco</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 3. BANDA DE SERVICIOS ══ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Mecánica general</span><i>✦</i><span>Diagnosis electrónica</span><i>✦</i><span>Mantenimiento</span><i>✦</i><span>Frenos</span><i>✦</i><span>Neumáticos</span><i>✦</i><span>Pre-ITV</span><i>✦</i><span>Aire acondicionado</span><i>✦</i><span>Electricidad y batería</span><i>✦</i>
+        <span>Mecánica general</span><i>✦</i><span>Diagnosis electrónica</span><i>✦</i><span>Mantenimiento</span><i>✦</i><span>Frenos</span><i>✦</i><span>Neumáticos</span><i>✦</i><span>Pre-ITV</span><i>✦</i><span>Aire acondicionado</span><i>✦</i><span>Electricidad y batería</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ══ 4. SERVICIOS ══ -->
+    <section class="section" id="servicios">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Servicios</p>
+          <h2 class="section__title">Todo lo que tu coche necesita, <span class="hl">sea de la marca que sea</span>.</h2>
+        </header>
+
+        <div class="services">
+          <article class="card service reveal">
+            <span class="service__num">01</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8a9 9 0 0 0-8.6 11.7L8 33.1a3.5 3.5 0 0 0 5 5l13.4-13.4A9 9 0 0 0 38 16l-5.4 5.4-5-1-1-5L32 10a9 9 0 0 0-2-2z"/></svg>
+            <h3>Mecánica general</h3>
+            <p>Embrague, distribución, juntas, refrigeración. Lo que suena, lo que gotea y lo que ya no tira como antes.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">02</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="4"/><path d="M12 26l6-8 5 6 4-4 7 6M18 40h12M24 34v6"/></svg>
+            <h3>Diagnosis electrónica</h3>
+            <p>Leemos la centralita, interpretamos el error y te contamos qué significa ese testigo antes de cambiar nada.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">03</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c-6 9-10 14-10 20a10 10 0 0 0 20 0c0-6-4-11-10-20z"/><path d="M19 28a5 5 0 0 0 5 5"/></svg>
+            <h3>Mantenimiento</h3>
+            <p>Aceite, filtros, correas y líquidos según el libro de tu coche. Sellamos el libro y mantienes la garantía.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">04</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="5"/><path d="M34 10a18 18 0 0 1 4 26"/><path d="M24 12v2M24 34v2M12 24h2M34 24h2"/></svg>
+            <h3>Frenos</h3>
+            <p>Pastillas, discos, líquido y latiguillos. Si chirría o vibra, mejor mirarlo esta semana que la que viene.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">05</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="9"/><path d="M24 6v9M24 33v9M6 24h9M33 24h9"/></svg>
+            <h3>Neumáticos</h3>
+            <p>Montaje, equilibrado, pinchazos y alineación. Te ayudamos a elegir rueda por uso, no por catálogo.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">06</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 26l4 4 8-9"/></svg>
+            <h3>Pre-ITV</h3>
+            <p>Repasamos lo que miran en la estación: luces, frenos, holguras, emisiones. Vas a la ITV a pasarla, no a probar.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">07</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v40M7 14l34 20M7 34l34-20"/><path d="M19 7l5 4 5-4M19 41l5-4 5 4M5 20l6-1-2-6M43 28l-6 1 2 6M5 28l6 1-2 6M43 20l-6-1 2-6"/></svg>
+            <h3>Aire acondicionado</h3>
+            <p>Carga de gas, búsqueda de fugas, filtro de habitáculo y malos olores. Que el verano no te pille sin aire.</p>
+          </article>
+          <article class="card service reveal">
+            <span class="service__num">08</span>
+            <svg class="service__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="3"/><path d="M13 14v-4h6v4M29 14v-4h6v4M13 26h6M16 23v6M29 26h6"/><path d="M26 30l-3 5h4l-3 5" /></svg>
+            <h3>Electricidad y batería</h3>
+            <p>Arranque, carga, alternador, luces y esa avería eléctrica que nadie encuentra. Batería nueva en el día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 5. CIFRAS ══ -->
+    <section class="stats" aria-label="GrameKànica en cifras">
+      <div class="wrap stats__row">
+        <div class="stat reveal"><p class="stat__num">+<span data-count="20">20</span></p><p class="stat__label">años abriendo la persiana en Santa Coloma</p></div>
+        <div class="stat reveal"><p class="stat__num"><span data-count="4.8" data-decimals="1">4,8</span><small>★</small></p><p class="stat__label">de nota media en Google</p></div>
+        <div class="stat reveal"><p class="stat__num"><span data-count="52">52</span></p><p class="stat__label">opiniones de clientes</p></div>
+        <div class="stat reveal"><p class="stat__num"><span data-count="100">100</span><small>%</small></p><p class="stat__label">multimarca: europeos, asiáticos, híbridos</p></div>
+      </div>
+    </section>
+
+    <!-- ══ 6. CITA Y DIAGNÓSTICO ONLINE ══ -->
+    <section class="section section--cita" id="cita">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Cita online</p>
+          <h2 class="section__title">Cuéntanos qué le pasa <span class="hl">y elige cuándo traerlo</span>.</h2>
+          <p class="section__lead">Cuatro pasos y menos de dos minutos. La cita queda pendiente hasta que te llamemos para confirmarla.</p>
+        </header>
+
+        <p class="demo-banner" data-demo-banner hidden>
+          Vista de prueba: la agenda de Onnex aún no está conectada. Los huecos son simulados y la solicitud no se envía al taller. Para pedir cita de verdad, llama al <a href="tel:+34934682573">934 68 25 73</a>.
+        </p>
+
+        <div class="booking" data-booking>
+          <form class="wizard" data-wizard novalidate>
+            <ol class="steps" aria-label="Pasos">
+              <li class="is-active" data-step-tab="1"><span>1</span>Zona</li>
+              <li data-step-tab="2"><span>2</span>Síntomas</li>
+              <li data-step-tab="3"><span>3</span>Día y hora</li>
+              <li data-step-tab="4"><span>4</span>Tus datos</li>
+            </ol>
+            <div class="steps__bar"><i data-step-bar></i></div>
+
+            <!-- Paso 1: zona -->
+            <fieldset class="panel is-active" data-panel="1">
+              <legend class="panel__title">¿Dónde notas el problema?</legend>
+              <p class="panel__hint">Toca la zona en el dibujo o elígela de la lista.</p>
+
+              <div class="car" data-car>
+                <svg viewBox="0 0 620 260" role="group" aria-label="Dibujo del coche con zonas seleccionables">
+                  <defs>
+                    <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#26262a" /><stop offset="1" stop-color="#141416" />
+                    </linearGradient>
+                  </defs>
+                  <line x1="10" y1="240" x2="610" y2="240" class="car__ground" />
+                  <path class="car__body" d="M30,190 L30,162 Q32,142 62,137 L150,128 L218,78 Q228,70 248,68 L372,68 Q394,68 410,80 L472,122 L562,132 Q588,136 590,160 L590,190 Q590,198 580,198 L512,198 A52,52 0 0 0 408,198 L202,198 A52,52 0 0 0 98,198 L40,198 Q30,198 30,190 Z" />
+                  <path class="car__glass" d="M228,124 L244,86 Q250,78 262,78 L302,78 L302,124 Z" />
+                  <path class="car__glass" d="M314,78 L366,78 Q386,78 400,90 L440,124 L314,124 Z" />
+                  <line class="car__line" x1="308" y1="80" x2="308" y2="196" />
+                  <line class="car__line" x1="150" y1="150" x2="580" y2="150" />
+                  <rect class="car__light" x="566" y="140" width="20" height="10" rx="4" />
+                  <rect class="car__light car__light--rear" x="32" y="148" width="12" height="12" rx="3" />
+                  <path class="car__line" d="M18,212 L48,212" />
+                  <g class="car__wheel"><circle cx="150" cy="198" r="40" /><circle cx="150" cy="198" r="18" class="car__rim" /></g>
+                  <g class="car__wheel"><circle cx="460" cy="198" r="40" /><circle cx="460" cy="198" r="18" class="car__rim" /></g>
+
+                  <g class="hot" data-zone="motor" tabindex="0" role="button" aria-label="Motor"><circle class="hot__pulse" cx="510" cy="114" r="15"/><circle class="hot__dot" cx="510" cy="114" r="15"/><text x="510" y="119">1</text></g>
+                  <g class="hot" data-zone="luces" tabindex="0" role="button" aria-label="Luces y batería"><circle class="hot__pulse" cx="580" cy="118" r="15"/><circle class="hot__dot" cx="580" cy="118" r="15"/><text x="580" y="123">2</text></g>
+                  <g class="hot" data-zone="frenos" tabindex="0" role="button" aria-label="Frenos"><circle class="hot__pulse" cx="460" cy="198" r="15"/><circle class="hot__dot" cx="460" cy="198" r="15"/><text x="460" y="203">3</text></g>
+                  <g class="hot" data-zone="ruedas" tabindex="0" role="button" aria-label="Ruedas"><circle class="hot__pulse" cx="150" cy="198" r="15"/><circle class="hot__dot" cx="150" cy="198" r="15"/><text x="150" y="203">4</text></g>
+                  <g class="hot" data-zone="aire" tabindex="0" role="button" aria-label="Aire acondicionado"><circle class="hot__pulse" cx="372" cy="104" r="15"/><circle class="hot__dot" cx="372" cy="104" r="15"/><text x="372" y="109">5</text></g>
+                  <g class="hot" data-zone="escape" tabindex="0" role="button" aria-label="Escape"><circle class="hot__pulse" cx="34" cy="222" r="15"/><circle class="hot__dot" cx="34" cy="222" r="15"/><text x="34" y="227">6</text></g>
+                  <g class="hot" data-zone="suspension" tabindex="0" role="button" aria-label="Suspensión"><circle class="hot__pulse" cx="150" cy="128" r="15"/><circle class="hot__dot" cx="150" cy="128" r="15"/><text x="150" y="133">7</text></g>
+                  <g class="hot" data-zone="revision" tabindex="0" role="button" aria-label="Revisión"><circle class="hot__pulse" cx="256" cy="160" r="15"/><circle class="hot__dot" cx="256" cy="160" r="15"/><text x="256" y="165">8</text></g>
+                </svg>
+              </div>
+
+              <div class="zones" role="radiogroup" aria-label="Zona del coche">
+                <label class="chip"><input type="radio" name="zona" value="motor" required /><span><b>1</b>Motor</span></label>
+                <label class="chip"><input type="radio" name="zona" value="luces" /><span><b>2</b>Luces y batería</span></label>
+                <label class="chip"><input type="radio" name="zona" value="frenos" /><span><b>3</b>Frenos</span></label>
+                <label class="chip"><input type="radio" name="zona" value="ruedas" /><span><b>4</b>Ruedas</span></label>
+                <label class="chip"><input type="radio" name="zona" value="aire" /><span><b>5</b>Aire</span></label>
+                <label class="chip"><input type="radio" name="zona" value="escape" /><span><b>6</b>Escape</span></label>
+                <label class="chip"><input type="radio" name="zona" value="suspension" /><span><b>7</b>Suspensión</span></label>
+                <label class="chip"><input type="radio" name="zona" value="revision" /><span><b>8</b>Revisión</span></label>
+              </div>
+              <p class="panel__error" data-error="1" hidden>Elige una zona para continuar.</p>
+            </fieldset>
+
+            <!-- Paso 2: síntomas -->
+            <fieldset class="panel" data-panel="2" hidden>
+              <legend class="panel__title">¿Qué notas? <span class="panel__zone" data-zone-name></span></legend>
+              <p class="panel__hint">Marca todo lo que encaje. Si no sabes, déjalo en blanco y cuéntanoslo abajo.</p>
+              <div class="symptoms" data-symptoms></div>
+
+              <label class="field">
+                <span class="field__label">Comentario <em>(opcional)</em></span>
+                <textarea name="comentario" rows="3" maxlength="600" placeholder="Ej.: hace un clac-clac al girar a la izquierda, sobre todo en frío."></textarea>
+              </label>
+
+              <div class="field">
+                <span class="field__label">¿Cómo llega el coche al taller?</span>
+                <div class="toggle" role="radiogroup">
+                  <label class="chip"><input type="radio" name="llegada" value="conduciendo" checked /><span>Puedo traerlo conduciendo</span></label>
+                  <label class="chip"><input type="radio" name="llegada" value="grua" /><span>Necesito grúa</span></label>
+                </div>
+                <p class="note" data-grua-note hidden>Sin problema. Te llamamos para coordinar la grúa con tu seguro.</p>
+              </div>
+            </fieldset>
+
+            <!-- Paso 3: día y hora -->
+            <fieldset class="panel" data-panel="3" hidden>
+              <legend class="panel__title">¿Cuándo te va bien?</legend>
+              <p class="panel__hint">Hora a la que dejas el coche. Solo aparecen los huecos libres.</p>
+              <div class="days" data-days role="radiogroup" aria-label="Día"></div>
+              <div class="times" data-times></div>
+              <p class="panel__error" data-error="3" hidden>Elige día y hora.</p>
+            </fieldset>
+
+            <!-- Paso 4: datos -->
+            <fieldset class="panel" data-panel="4" hidden>
+              <legend class="panel__title">¿A quién llamamos?</legend>
+              <div class="fields">
+                <label class="field"><span class="field__label">Nombre</span><input name="nombre" autocomplete="given-name" required maxlength="60" /></label>
+                <label class="field"><span class="field__label">Móvil</span><input name="movil" type="tel" inputmode="tel" autocomplete="tel" required pattern="^(\+34\s?)?[6789](\s?\d){8}$" placeholder="6xx xxx xxx" /></label>
+                <label class="field"><span class="field__label">Matrícula</span><input name="matricula" required maxlength="10" pattern="^[A-Za-z0-9\- ]{4,10}$" placeholder="1234 ABC" autocapitalize="characters" /></label>
+                <label class="field"><span class="field__label">Marca y modelo <em>(opcional)</em></span><input name="modelo" maxlength="60" placeholder="Seat León 2018" /></label>
+              </div>
+              <label class="check"><input type="checkbox" name="whatsapp" checked /><span>Avisadme también por WhatsApp</span></label>
+              <label class="check"><input type="checkbox" name="privacidad" required /><span>He leído y acepto la <a href="legal.html#privacidad" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+              <p class="panel__error" data-error="4" hidden>Revisa los campos marcados.</p>
+            </fieldset>
+
+            <div class="wizard__nav">
+              <button type="button" class="btn btn--ghost" data-prev hidden>Atrás</button>
+              <button type="button" class="btn btn--primary" data-next>Siguiente</button>
+              <button type="submit" class="btn btn--primary" data-submit hidden>Enviar solicitud</button>
+            </div>
+          </form>
+
+          <aside class="summary" aria-live="polite">
+            <p class="summary__title">Tu solicitud</p>
+            <dl>
+              <div><dt>Zona</dt><dd data-sum="zona">—</dd></div>
+              <div><dt>Síntomas</dt><dd data-sum="sintomas">—</dd></div>
+              <div><dt>Llegada</dt><dd data-sum="llegada">Conduciendo</dd></div>
+              <div><dt>Día y hora</dt><dd data-sum="cuando">—</dd></div>
+              <div><dt>Contacto</dt><dd data-sum="contacto">—</dd></div>
+            </dl>
+            <p class="summary__foot">Sin compromiso. El presupuesto se hace en el taller, después del diagnóstico.</p>
+          </aside>
+
+          <div class="done" data-done hidden tabindex="-1">
+            <svg class="done__ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-18"/></svg>
+            <p class="kicker">Solicitud recibida</p>
+            <h3 class="done__title">Nº de orden <span data-order>GK-000000-0000</span></h3>
+            <p class="done__text" data-done-text>Te llamaremos para confirmar la cita. Hasta entonces, el hueco queda apartado para ti.</p>
+            <p class="done__when" data-done-when></p>
+            <button type="button" class="btn btn--ghost" data-reset>Hacer otra solicitud</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 7. EL TALLER ══ -->
+    <section class="section taller" id="taller">
+      <div class="wrap taller__grid">
+        <figure class="taller__photo reveal">
+          <img src="assets/img/taller.jpg" alt="Manos de mecánico midiendo una llanta con una cinta métrica" width="1024" height="684" loading="lazy" />
+          <figcaption>Foto: Ivan Radic · CC BY 2.0</figcaption>
+        </figure>
+        <div class="taller__copy">
+          <p class="kicker">El taller</p>
+          <h2 class="section__title">Un taller de barrio, <span class="hl">con las herramientas de un concesionario</span>.</h2>
+          <p class="section__lead">
+            En GrameKànica trabajamos con cualquier marca y con equipos de diagnosis actualizados.
+            Pero lo que más nos piden los clientes no es tecnología: es que alguien les explique qué pasa, sin prisas y sin letra pequeña.
+          </p>
+          <ul class="points">
+            <li class="reveal"><b>Te lo explicamos</b><span>Qué falla, por qué y qué pasa si lo dejas para más adelante.</span></li>
+            <li class="reveal"><b>Ves las piezas</b><span>Las piezas cambiadas te las enseñamos. Si las quieres, son tuyas.</span></li>
+            <li class="reveal"><b>Nada sin tu aprobación</b><span>Si aparece algo nuevo durante la reparación, te llamamos antes de tocarlo.</span></li>
+            <li class="reveal"><b>Nos adaptamos a ti</b><span>Dejas el coche a primera hora y lo recoges a la salida del trabajo.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 8. OPINIONES ══ -->
+    <section class="section opiniones" id="opiniones">
+      <div class="wrap">
+        <header class="section__head section__head--row">
+          <div>
+            <p class="kicker">Opiniones en Google</p>
+            <h2 class="section__title"><span class="hl">4,8</span> de 5 con 52 opiniones.</h2>
+          </div>
+          <div class="carousel__ctrl">
+            <button type="button" class="round" data-car-prev aria-label="Opinión anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+            <button type="button" class="round" data-car-next aria-label="Opinión siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
+        </header>
+        <div class="carousel" data-carousel tabindex="0" aria-label="Opiniones de clientes">
+          <!-- Las tarjetas se generan desde lib/manifest.js (opiniones). Ver el comentario allí. -->
+        </div>
+        <a class="link-arrow" data-google-link href="#" target="_blank" rel="noopener">Ver todas las opiniones en Google →</a>
+      </div>
+    </section>
+
+    <!-- ══ 9. CÓMO TRABAJAMOS ══ -->
+    <section class="section proceso" id="proceso">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Cómo trabajamos</p>
+          <h2 class="section__title">Del primer ruido <span class="hl">a las llaves en tu mano</span>.</h2>
+        </header>
+        <ol class="flow">
+          <li class="card flow__step reveal"><span class="flow__n">01</span><h3>Cita</h3><p>Online o por teléfono. Nos cuentas qué notas y eliges cuándo traerlo.</p></li>
+          <li class="card flow__step reveal"><span class="flow__n">02</span><h3>Diagnóstico</h3><p>Revisamos el coche y localizamos la avería. Sin cambiar piezas para probar.</p></li>
+          <li class="card flow__step reveal"><span class="flow__n">03</span><h3>Presupuesto</h3><p>Te llamamos con el precio cerrado. Solo reparamos si dices que sí.</p></li>
+          <li class="card flow__step reveal"><span class="flow__n">04</span><h3>Recogida</h3><p>Te avisamos cuando está listo y te explicamos qué se ha hecho.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ 10. PREGUNTAS FRECUENTES ══ -->
+    <section class="section faq" id="faq">
+      <div class="wrap faq__grid">
+        <header class="section__head">
+          <p class="kicker">Preguntas frecuentes</p>
+          <h2 class="section__title">Lo que nos preguntáis <span class="hl">antes de venir</span>.</h2>
+        </header>
+        <div class="faq__list">
+          <details class="qa">
+            <summary>¿Con qué marcas trabajáis?</summary>
+            <p>Con todas. Somos un taller multimarca: turismos europeos, asiáticos y americanos, de gasolina, diésel e híbridos. Si tu coche tiene algo muy específico, te lo decimos al pedir la cita.</p>
+          </details>
+          <details class="qa">
+            <summary>¿Pierdo la garantía del fabricante si no voy al concesionario?</summary>
+            <p>No. La normativa europea te permite hacer el mantenimiento en un taller independiente sin perder la garantía, siempre que se sigan las indicaciones del fabricante y se usen piezas de calidad equivalente. Te sellamos el libro de mantenimiento.</p>
+          </details>
+          <details class="qa">
+            <summary>¿Sabré el precio antes de que reparéis nada?</summary>
+            <p>Siempre. Después del diagnóstico te llamamos con un presupuesto cerrado y no empezamos hasta que lo apruebes. Si durante la reparación aparece algo más, volvemos a llamarte.</p>
+          </details>
+          <details class="qa">
+            <summary>¿Las reparaciones tienen garantía?</summary>
+            <p>Sí. Todas nuestras reparaciones tienen la garantía legal mínima de tres meses o 2.000 km, y las piezas, la garantía de su fabricante. Te lo detallamos en la factura.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 11. CONTACTO ══ -->
+    <section class="section contacto" id="contacto">
+      <div class="wrap contacto__grid">
+        <div class="contacto__copy">
+          <p class="kicker">Contacto</p>
+          <h2 class="contacto__title">¿Ruido raro?<br /><span class="hl">Tráelo.</span></h2>
+
+          <dl class="info">
+            <div>
+              <dt>Dirección</dt>
+              <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Carrer+del+Per%C3%BA+23+08921+Santa+Coloma+de+Gramenet" target="_blank" rel="noopener">Carrer del Perú, 23<br />08921 Santa Coloma de Gramenet</a></dd>
+            </div>
+            <div>
+              <dt>Teléfono</dt>
+              <dd><a class="info__tel" href="tel:+34934682573">934 68 25 73</a></dd>
+            </div>
+            <div>
+              <dt>Horario</dt>
+              <dd>
+                <table class="hours">
+                  <tr><th>Lunes a viernes</th><td>9:15–13:15 · 15:15–19:15</td></tr>
+                  <tr><th>Sábado y domingo</th><td>Cerrado</td></tr>
+                </table>
+              </dd>
+            </div>
+          </dl>
+          <div class="contacto__ctas">
+            <a class="btn btn--primary" href="#cita">Pedir cita</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrer+del+Per%C3%BA+23+08921+Santa+Coloma+de+Gramenet" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+        </div>
+
+        <div class="map" data-map>
+          <div class="map__placeholder">
+            <svg viewBox="0 0 400 300" aria-hidden="true" class="map__art">
+              <path d="M0 80 L400 40 M0 190 L400 150 M0 260 L400 240 M90 0 L130 300 M230 0 L250 300 M330 0 L360 300" />
+              <path class="map__main" d="M0 140 Q200 100 400 110" />
+            </svg>
+            <span class="map__pin" aria-hidden="true"></span>
+            <button type="button" class="btn btn--primary btn--sm" data-map-load>Ver mapa</button>
+            <p class="map__note">Al cargar el mapa, Google puede usar cookies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ 12. PIE ══ -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="logo logo--foot" href="#top" aria-label="GrameKànica, volver arriba">
+        <span class="logo__word">Grame<span class="logo__k">K</span>ànica</span>
+        <span class="logo__sub">Centre de reparació d'automòbils</span>
+      </a>
+      <p class="footer__addr">Carrer del Perú, 23 · 08921 Santa Coloma de Gramenet · <a href="tel:+34934682573">934 68 25 73</a></p>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="legal.html#aviso-legal">Aviso legal</a>
+        <a href="legal.html#privacidad">Privacidad</a>
+        <a href="legal.html#cookies">Cookies</a>
+      </nav>
+      <p class="footer__copy">© <span data-year>2026</span> GrameKànica</p>
+    </div>
+  </footer>
+
+  <a class="fab" href="#cita" data-fab>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    Pedir cita
+  </a>
+</body>
+</html>
